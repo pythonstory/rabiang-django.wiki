@@ -3,3 +3,4 @@
 - init project
 - startproject
 - change folder name ```project``` into ```conf```
+- startapp blog
